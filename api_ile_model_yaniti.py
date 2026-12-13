@@ -4,15 +4,15 @@ from inference_sdk import InferenceHTTPClient, InferenceConfiguration
 # 2. Connect to your workflow
 client = InferenceHTTPClient(
     api_url="https://serverless.roboflow.com",
-    api_key="TFnsbu4N6UvkCWzu7Y6h"
+    api_key="api_key"
 ).configure(InferenceConfiguration(
     api_key_transport="header"  # header-based auth (inference v1.5.0+)
 ))
 
 # 3. Run your workflow on an image
 result = client.run_workflow(
-    workspace_name="sukhoi8a4s-workspace",
-    workflow_id="red-ball-detection-new-abhiz-1-rfdetr-small-t1-vred-ball-detection-new-abhiz-1-rfdetr-small-t1-logic",
+    workspace_name="-workspace",
+    workflow_id="id",
     images={
         "image": "YOUR_IMAGE.jpg" # Path to your image file
     },
